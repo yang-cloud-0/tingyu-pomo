@@ -51,3 +51,38 @@
  #tingyu-web-controls[data-phase=route-reward] #web-dialog-actions button{min-height:52px}
  #web-dialog-actions button[data-relic] span{margin-top:3px}
 }
+
+/* Keep the battle visible while preserving the full touch controls on phones. */
+#tingyu-web-controls[data-phase=play] #web-hud {
+  background:color-mix(in srgb,var(--panel) 82%,transparent);
+  border-color:color-mix(in srgb,var(--accent) 46%,transparent);
+}
+@media (hover:hover) and (pointer:fine) {
+  #tingyu-web-controls[data-phase=play] #web-hud {
+    inset:12px auto auto 50%; transform:translateX(-50%);
+    width:min(720px,calc(100% - 32px)); padding:6px 10px;
+  }
+  #tingyu-web-controls[data-phase=play] #web-hud button {min-height:31px;padding:3px 8px;font-size:13px}
+  #tingyu-web-controls[data-phase=play] #touch-joystick {display:none}
+  #tingyu-web-controls[data-phase=play] #web-actions {
+    grid-template-columns:repeat(3,minmax(80px,auto));gap:4px;
+    right:14px;bottom:14px;
+  }
+  #tingyu-web-controls[data-phase=play] #web-actions::before {
+    content:"WASD / 方向键移动";
+    grid-column:1/-1;justify-self:end;padding:2px 6px;border-radius:5px;
+    background:var(--panel);color:#eef6f1;font-size:11px;
+  }
+  #tingyu-web-controls[data-phase=play] #web-actions button {
+    min-height:31px;padding:4px 7px;border-radius:8px;font-size:12px;
+  }
+  #tingyu-web-controls[data-phase=play] #web-actions button.act-main {border-width:1px!important}
+}
+@media (pointer:coarse) {
+  #tingyu-web-controls[data-phase=play] #web-hud {inset:6px 8px auto;padding:5px 8px}
+  #tingyu-web-controls[data-phase=play] #touch-joystick {width:104px;height:104px;left:12px}
+  #tingyu-web-controls[data-phase=play] #touch-joystick>span {width:max-content;left:50%;transform:translateX(-50%)}
+  #tingyu-web-controls[data-phase=play] #web-actions {grid-template-columns:repeat(3,65px);gap:5px;right:10px}
+  #tingyu-web-controls[data-phase=play] #web-actions button {min-height:44px;border-radius:12px}
+  #tingyu-web-controls[data-phase=play] #web-actions button.act-main {min-height:48px}
+}
