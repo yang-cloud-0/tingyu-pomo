@@ -1,0 +1,5 @@
+PASS complete real ranked round through keyboard controls
+PASS actual AI opponent fights during match
+PASS one stored rank result
+PASS rating compares actual AI score
+PASS no runtime errors

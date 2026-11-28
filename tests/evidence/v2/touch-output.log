@@ -1,0 +1,56 @@
+PASS 1280x720 dpr1: touch starts trial
+PASS 1280x720 dpr1: visible centre has no direction bias
+PASS 1280x720 dpr1: visible joystick moves right
+PASS 1280x720 dpr1: visible joystick moves left
+PASS 1280x720 dpr1: visible joystick moves up
+PASS 1280x720 dpr1: visible joystick moves down
+PASS 1280x720 dpr1: two-finger full charge
+PASS 1280x720 dpr1: moves during other finger charge
+PASS 1280x720 dpr1: release attacks and clears movement
+PASS 1280x720 dpr1: touch resumes after background pause
+PASS 1280x720 dpr1: drag outside pad and cancel cannot stick
+PASS 1280x720 dpr1: orientation resize clears active gesture
+PASS 1280x720 dpr1: framebuffer follows resized window
+PASS 1280x720 dpr1: movement survives portrait-to-landscape resize
+PASS 896x414 dpr1: touch starts trial
+PASS 896x414 dpr1: visible centre has no direction bias
+PASS 896x414 dpr1: visible joystick moves right
+PASS 896x414 dpr1: visible joystick moves left
+PASS 896x414 dpr1: visible joystick moves up
+PASS 896x414 dpr1: visible joystick moves down
+PASS 896x414 dpr1: two-finger full charge
+PASS 896x414 dpr1: moves during other finger charge
+PASS 896x414 dpr1: release attacks and clears movement
+PASS 896x414 dpr1: touch resumes after background pause
+PASS 896x414 dpr1: drag outside pad and cancel cannot stick
+PASS 896x414 dpr1: orientation resize clears active gesture
+PASS 896x414 dpr1: framebuffer follows resized window
+PASS 896x414 dpr1: movement survives portrait-to-landscape resize
+PASS 896x414 dpr2: touch starts trial
+PASS 896x414 dpr2: visible centre has no direction bias
+PASS 896x414 dpr2: visible joystick moves right
+PASS 896x414 dpr2: visible joystick moves left
+PASS 896x414 dpr2: visible joystick moves up
+PASS 896x414 dpr2: visible joystick moves down
+PASS 896x414 dpr2: two-finger full charge
+PASS 896x414 dpr2: moves during other finger charge
+PASS 896x414 dpr2: release attacks and clears movement
+PASS 896x414 dpr2: touch resumes after background pause
+PASS 896x414 dpr2: drag outside pad and cancel cannot stick
+PASS 896x414 dpr2: orientation resize clears active gesture
+PASS 896x414 dpr2: framebuffer follows resized window
+PASS 896x414 dpr2: movement survives portrait-to-landscape resize
+PASS 932x430 dpr3: touch starts trial
+PASS 932x430 dpr3: visible centre has no direction bias
+PASS 932x430 dpr3: visible joystick moves right
+PASS 932x430 dpr3: visible joystick moves left
+PASS 932x430 dpr3: visible joystick moves up
+PASS 932x430 dpr3: visible joystick moves down
+PASS 932x430 dpr3: two-finger full charge
+PASS 932x430 dpr3: moves during other finger charge
+PASS 932x430 dpr3: release attacks and clears movement
+PASS 932x430 dpr3: touch resumes after background pause
+PASS 932x430 dpr3: drag outside pad and cancel cannot stick
+PASS 932x430 dpr3: orientation resize clears active gesture
+PASS 932x430 dpr3: framebuffer follows resized window
+PASS 932x430 dpr3: movement survives portrait-to-landscape resize

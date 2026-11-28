@@ -1,0 +1,19 @@
+PASS bounded chunks in sun
+PASS weather HUD sun
+PASS bounded chunks in heat
+PASS weather HUD heat
+PASS bounded chunks in cloud
+PASS weather HUD cloud
+PASS bounded chunks in rain
+PASS weather HUD rain
+PASS bounded chunks in storm
+PASS weather HUD storm
+PASS bounded chunks in snow
+PASS weather HUD snow
+PASS travel recycles chunk cache
+PASS camera follows world coordinates
+PASS autosave does not grow HUD node count
+PASS cast flame
+PASS cast frost
+PASS cast storm
+PASS weather and streamed terrain have no runtime errors

@@ -1,0 +1,22 @@
+{
+  "checks": [
+    "nearby hit damages and staggers",
+    "distant attack cannot globally stagger enemies",
+    "enemy 0 emits attack effect",
+    "melee attack 0 damages",
+    "enemy 1 emits attack effect",
+    "ranged volley 1 emitted",
+    "enemy 2 emits attack effect",
+    "melee attack 2 damages",
+    "enemy 3 emits attack effect",
+    "melee attack 3 damages",
+    "enemy 4 emits attack effect",
+    "ranged volley 4 emitted",
+    "enemy 5 emits attack effect",
+    "melee attack 5 damages",
+    "lethal enemy attack removes resumable run",
+    "attack faces the target",
+    "thirty simulated minutes keep combat collections bounded"
+  ],
+  "errors": []
+}

@@ -1,0 +1,23 @@
+PASS seeded terrain 0,0
+PASS seeded terrain 230,-190
+PASS seeded terrain -5000,9000
+PASS seeded terrain 100000,-100000
+PASS grass dry snow and river generated
+PASS automatic weather changes over time
+PASS snow gradually freezes rivers
+PASS frozen river tiles exist
+PASS heat thaws frozen river
+PASS mood schedules quick weather transition
+PASS day night clock advances
+PASS world seed mood and clock restore
+PASS travel exceeds old fixed arena bounds
+PASS flame unlocks at level two
+PASS frost locked before level three
+PASS frost creates temporary ice patch
+PASS storm unlocks at level five
+PASS six enemy types appear in mixed biome
+PASS endless waves continue after six
+PASS endless run restores world and wave
+PASS world snapshot saved
+PASS world survives serialization
+22 world checks passed

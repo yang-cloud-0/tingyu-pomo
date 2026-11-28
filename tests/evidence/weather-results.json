@@ -1,0 +1,25 @@
+{
+  "checks": [
+    "bounded chunks in sun",
+    "weather HUD sun",
+    "bounded chunks in heat",
+    "weather HUD heat",
+    "bounded chunks in cloud",
+    "weather HUD cloud",
+    "bounded chunks in rain",
+    "weather HUD rain",
+    "bounded chunks in storm",
+    "weather HUD storm",
+    "bounded chunks in snow",
+    "weather HUD snow",
+    "travel recycles chunk cache",
+    "camera follows world coordinates",
+    "autosave does not grow HUD node count",
+    "cast flame",
+    "cast frost",
+    "cast storm",
+    "weather and streamed terrain have no runtime errors"
+  ],
+  "errors": [],
+  "device": "desktop Chrome and emulated phone landscape"
+}

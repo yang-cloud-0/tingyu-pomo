@@ -1,0 +1,8 @@
+PASS real attack earns permanent reward
+PASS death retains reward and clears dead run
+PASS death state survives page reload
+PASS earned reward buys permanent upgrade
+PASS new run uses permanent attack upgrade
+PASS escape cannot resume a removed gameplay scene
+PASS continuous realtime play keeps scene bounded
+PASS recovery and continuous play have no runtime errors

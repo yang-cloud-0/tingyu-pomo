@@ -1,0 +1,30 @@
+PASS permanent unlock charges once
+PASS invalid unlock rejected
+PASS insufficient currency rejected
+PASS unlocked ultimate usable
+PASS ultimate cooldown
+PASS ultimate starts locked
+PASS diagonal movement normalized
+PASS vertical free movement
+PASS hold starts
+PASS full charge holds
+PASS release launches
+PASS upward dodge
+PASS dodge moves with invulnerability
+PASS light attacks
+PASS kill earns permanent currency
+PASS kill cannot reward twice
+PASS growth spends without pausing
+PASS growth leaves combat running
+PASS no growth debt
+PASS snapshot resumes hp and wave
+PASS invalid run rejected
+PASS six waves continue endless exploration
+PASS win rewards once
+PASS first slot saved
+PASS second slot saved
+PASS latest valid save selected
+PASS corrupt newest falls back
+PASS storage failure reported without seq advance
+PASS independent process reload preserves currency skills and run
+29 checks passed

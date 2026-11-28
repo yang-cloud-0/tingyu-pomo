@@ -1,0 +1,13 @@
+{
+  "checks": [
+    "phone touch starts game",
+    "two finger full charge",
+    "joystick moves while other finger charges",
+    "phone release launches charged attack",
+    "touch release clears joystick",
+    "touch cancel clears charge without attacking",
+    "mobile simulation has no runtime errors"
+  ],
+  "errors": [],
+  "hardwareTested": false
+}

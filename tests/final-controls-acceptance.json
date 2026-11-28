@@ -1,0 +1,112 @@
+{
+  "version": "0.2.1",
+  "date": "2026-11-14T02:48:58.537457",
+  "total": 62,
+  "checks": [
+    "665x675: 1x visibly tappable before start",
+    "665x675: 2x visibly tappable before start",
+    "665x675: 3x visibly tappable before start",
+    "665x675: 4x visibly tappable before start",
+    "665x675: touch joystick moves right",
+    "665x675: touch joystick moves left",
+    "665x675: touch joystick moves up",
+    "665x675: touch joystick moves down",
+    "665x675: release stops movement",
+    "665x675: direct 2x selector updates game state",
+    "665x675: two-finger movement and full charge",
+    "665x675: movement continues while other finger charges",
+    "665x675: release ends charge",
+    "665x675: paused state clearly explains disabled movement",
+    "665x675: paused position stays fixed",
+    "665x675: resume restores joystick control",
+    "665x675: joystick survives viewport rotation",
+    "665x675: 4x opens explicit free membership gate",
+    "665x675: 3x selectable while paused",
+    "665x675: speed preference survives reload",
+    "665x675: death clearly disables joystick and offers restart",
+    "665x675: restart restores joystick",
+    "896x414: 1x visibly tappable before start",
+    "896x414: 2x visibly tappable before start",
+    "896x414: 3x visibly tappable before start",
+    "896x414: 4x visibly tappable before start",
+    "896x414: touch joystick moves right",
+    "896x414: touch joystick moves left",
+    "896x414: touch joystick moves up",
+    "896x414: touch joystick moves down",
+    "896x414: release stops movement",
+    "896x414: direct 2x selector updates game state",
+    "896x414: two-finger movement and full charge",
+    "896x414: movement continues while other finger charges",
+    "896x414: release ends charge",
+    "896x414: paused state clearly explains disabled movement",
+    "896x414: paused position stays fixed",
+    "896x414: resume restores joystick control",
+    "896x414: joystick survives viewport rotation",
+    "896x414: 4x opens explicit free membership gate",
+    "896x414: 3x selectable while paused",
+    "896x414: speed preference survives reload",
+    "390x844: 1x visibly tappable before start",
+    "390x844: 2x visibly tappable before start",
+    "390x844: 3x visibly tappable before start",
+    "390x844: 4x visibly tappable before start",
+    "390x844: touch joystick moves right",
+    "390x844: touch joystick moves left",
+    "390x844: touch joystick moves up",
+    "390x844: touch joystick moves down",
+    "390x844: release stops movement",
+    "390x844: direct 2x selector updates game state",
+    "390x844: two-finger movement and full charge",
+    "390x844: movement continues while other finger charges",
+    "390x844: release ends charge",
+    "390x844: paused state clearly explains disabled movement",
+    "390x844: paused position stays fixed",
+    "390x844: resume restores joystick control",
+    "390x844: joystick survives viewport rotation",
+    "390x844: 4x opens explicit free membership gate",
+    "390x844: 3x selectable while paused",
+    "390x844: speed preference survives reload"
+  ],
+  "errors": [],
+  "typecheck": "passed",
+  "build": {
+    "exitCode": 36,
+    "log": "D:\\work\\game\\cocos\\tingyu-reborn\\temp\\release-build.log",
+    "completed": true
+  },
+  "actualUserTab": {
+    "browser": "Codex in-app browser",
+    "viewport": [
+      665,
+      675
+    ],
+    "observedMovement": [
+      [
+        0,
+        0
+      ],
+      [
+        32,
+        19
+      ],
+      [
+        74,
+        31
+      ]
+    ],
+    "speed2Selected": true,
+    "leftReady": "full health, paused, 1x",
+    "proof": [
+      "tests/evidence/v021/user-tab-working.png",
+      "tests/evidence/v021/user-tab-ready.png"
+    ]
+  },
+  "limits": [
+    "Mobile browser emulation; no physical phone certification"
+  ],
+  "sha256": {
+    "assets\\scripts\\ArenaGame.ts": "649be91b6f1debc6e58265b2debfaf249e2ce2e284b2bdaa4106dbb477f4d9cc",
+    "tools\\web-controls.js": "63cb1d9e3abc3540f926135ecae23d3586606d841df53465d1df3405ba0d0ded",
+    "tools\\web-controls.css": "3426821d129792e0d11d05e927ce03952f8e6d64b554e9e285d087e640082915",
+    "tools\\finish_web.py": "f6accf067d63964ddbe4c2362b65188730d66741339589d52797a5d665698324"
+  }
+}

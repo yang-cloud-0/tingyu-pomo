@@ -1,0 +1,19 @@
+{
+  "errors": [],
+  "console": [
+    "timeEnd: Init Base: 18.27099609375 ms",
+    "timeEnd: Init Infrastructure: 35.016845703125 ms",
+    "log: [PHYSICS2D]: register box2d.",
+    "timeEnd: Init SubSystem: 77.466064453125 ms",
+    "log: Cocos Creator v3.8.8",
+    "log: Using custom pipeline: Builtin",
+    "timeEnd: Init Project: 34.969970703125 ms",
+    "timeEnd: LoadScene db://assets/scenes/Arena.scene: 20.121826171875 ms",
+    "timeEnd: InitScene: 0.2021484375 ms",
+    "timeEnd: AttachPersist: 0.133056640625 ms",
+    "timeEnd: AutoRelease: 0.175048828125 ms",
+    "timeEnd: Destroy: 0.257080078125 ms",
+    "timeEnd: Activate: 31.01416015625 ms",
+    "log: Success to load scene: db://assets/scenes/Arena.scene"
+  ]
+}

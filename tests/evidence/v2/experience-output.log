@@ -1,0 +1,32 @@
+PASS visible joystick works with mouse and releases
+PASS mood immediately updates full HUD warm
+PASS mood immediately updates full HUD rainy
+PASS mood immediately updates full HUD frost
+PASS mood immediately updates full HUD wander
+PASS background pause displays visible overlay
+PASS paused simulation does not advance
+PASS large touch resume button resumes game
+PASS speed control runs actual 2x simulation
+PASS speed control runs actual 3x simulation
+PASS 4x is gated before membership experience
+PASS free explicitly labelled member experience enables 4x
+PASS 4x advances collision simulation at four times speed
+PASS membership experience and speed survive reload
+PASS expired member experience cannot keep 4x
+PASS AI takeover navigates without player input
+PASS manual input overrides takeover immediately
+PASS AI resumes after manual override window
+PASS manual heavy charge overrides AI skill decisions
+PASS adaptive director responds to low health in actual runtime
+PASS save returns to menu before ranked entry
+PASS local AI ranked entry opens
+PASS ranked uses fixed difficulty
+PASS actual AI rival advances in parallel with player
+PASS ranked disables AI takeover
+PASS rank challenge settles rating and win exactly once
+PASS local rank history survives reload
+PASS phone visible joystick moves right
+PASS phone visible joystick moves left
+PASS phone visible joystick moves up
+PASS phone visible joystick moves down
+PASS new features have no browser runtime errors

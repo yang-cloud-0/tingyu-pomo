@@ -1,0 +1,71 @@
+{
+  "date": "2026-11-13T16:07:58.302506",
+  "version": "0.2.0",
+  "results": {
+    "typecheck": {
+      "count": 0,
+      "report": "tests\\evidence\\v2\\typecheck-results.json"
+    },
+    "compile-model": {
+      "count": 0,
+      "report": "tests\\evidence\\v2\\compile-model-results.json"
+    },
+    "model": {
+      "count": 29,
+      "report": "tests\\evidence\\v2\\model-results.json"
+    },
+    "world": {
+      "count": 22,
+      "report": "tests\\evidence\\v2\\world-results.json"
+    },
+    "combat": {
+      "count": 17,
+      "report": "tests\\evidence\\v2\\combat-results.json"
+    },
+    "systems": {
+      "count": 24,
+      "report": "tests\\evidence\\v2\\systems-results.json"
+    },
+    "browser": {
+      "count": 19,
+      "report": "tests\\evidence\\browser-results.json"
+    },
+    "weather": {
+      "count": 19,
+      "report": "tests\\evidence\\weather-results.json"
+    },
+    "touch": {
+      "count": 56,
+      "report": "tests\\evidence\\v2\\touch-matrix-results.json"
+    },
+    "experience": {
+      "count": 34,
+      "report": "tests\\evidence\\v2\\experience-results.json"
+    },
+    "ranked-match": {
+      "count": 5,
+      "report": "tests\\evidence\\v2\\ranked-match-results.json"
+    },
+    "recovery": {
+      "count": 8,
+      "report": "tests\\evidence\\recovery-results.json"
+    }
+  },
+  "total": 233,
+  "limits": [
+    "Touch verified in emulated phone viewports and pixel densities; physical phone not certified",
+    "Membership is a clearly labelled free local experience",
+    "Ranked mode is a real local AI shadow race; no network players or payments"
+  ],
+  "sha256": {
+    "assets\\scripts\\ArenaGame.ts": "7a1337635e7b818b1722466c5817fdf0ab30b57d89d7d9c7f76e43026defb0c4",
+    "assets\\scripts\\Assist.ts": "1c8183b1ac19016b67e8871d4898294e792613c4c9156b752053544348b7f276",
+    "assets\\scripts\\GameModel.ts": "0f3d4152e7067d9af90b1fbac8f035d97a51a44c58cc0e4865857ce6af780472",
+    "assets\\scripts\\HudTheme.ts": "17ebec5bb06fa045804713886ab3163d460e5079a016bdcf8e795b4782196c98",
+    "assets\\scripts\\Ranked.ts": "a4662d5a8da686aa843d7c3a05fe0aee7af74482ab94bfb28ef468f11c4d5c85",
+    "assets\\scripts\\RankedRival.ts": "6453f62cf250eca071b4e4b0a0b83fe335163f15ffc957a0314b117412615952",
+    "assets\\scripts\\SaveStore.ts": "32cb5878dbc48480ba38e52b7993660597f0436dcc2721fdbabe6f103711c23f",
+    "assets\\scripts\\World.ts": "463cd89c9d89a797aa07a18969617ff596100fff40635f6ebbab735d604be099",
+    "assets\\scripts\\WorldPainter.ts": "8541528e85ed97f2ee675f8330bc09384f51aa5d7ab56ca34dd29a62b7c66cb5"
+  }
+}

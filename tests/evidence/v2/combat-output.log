@@ -1,0 +1,18 @@
+PASS nearby hit damages and staggers
+PASS distant attack cannot globally stagger enemies
+PASS enemy 0 emits attack effect
+PASS melee attack 0 damages
+PASS enemy 1 emits attack effect
+PASS ranged volley 1 emitted
+PASS enemy 2 emits attack effect
+PASS melee attack 2 damages
+PASS enemy 3 emits attack effect
+PASS melee attack 3 damages
+PASS enemy 4 emits attack effect
+PASS ranged volley 4 emitted
+PASS enemy 5 emits attack effect
+PASS melee attack 5 damages
+PASS lethal enemy attack removes resumable run
+PASS attack faces the target
+PASS thirty simulated minutes keep combat collections bounded
+17 combat checks passed

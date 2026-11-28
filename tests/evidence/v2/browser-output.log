@@ -1,0 +1,20 @@
+PASS all twelve new animation frames loaded
+PASS start button opens real combat
+PASS running cycles through multiple atlas frames
+PASS WASD moves freely on both axes
+PASS keyboard full charge uses new windup frame
+PASS release creates textured VFX objects
+PASS pause preserves run
+PASS browser reload retains run
+PASS continue restores position
+PASS training opens permanent progression UI
+PASS buy UI unlocks nova and deducts currency
+PASS unlock survives real page reload
+PASS rain creates cooldown and texture effects
+PASS unlocked nova can be cast
+PASS loadout screen opens from live run
+PASS touch loadout equips selected skill
+PASS return from loadout restores run with new skill UI
+PASS no browser runtime errors
+PASS closing and reopening Chrome retains permanent and run saves
+TOTAL 19

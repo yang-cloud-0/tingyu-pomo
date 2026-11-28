@@ -1,0 +1,25 @@
+PASS actual simulated time 1x
+PASS actual simulated time 2x
+PASS actual simulated time 3x
+PASS actual simulated time 4x
+PASS adaptive algorithm eases sustained injury pressure
+PASS ranked ignores adaptive difficulty
+PASS AI navigates world without manual input
+PASS AI defeats actual spawned enemies
+PASS rank win adds rating
+PASS rank result settles exactly once
+PASS rank defeat subtracts rating
+PASS settings member experience and rank survive serialization
+PASS rank trial resumes mode and target
+PASS rank trial ends after ninety game seconds
+PASS rank scoring rewards kills progress and survival
+PASS rating changes rank badge
+PASS quick kills build an eight-hit chain
+PASS bounty and chain rewards arrive without pausing combat
+PASS chain milestone resumes from save
+PASS ranked rival actually fights and scores
+PASS ranked rival shares terrain seed
+PASS AI rival state survives save and reload
+PASS player save includes rival progress
+PASS defeated rival does not resurrect after reload
+24 system checks passed

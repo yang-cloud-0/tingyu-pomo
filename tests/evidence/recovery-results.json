@@ -1,0 +1,20 @@
+{
+  "checks": [
+    "real attack earns permanent reward",
+    "death retains reward and clears dead run",
+    "death state survives page reload",
+    "earned reward buys permanent upgrade",
+    "new run uses permanent attack upgrade",
+    "escape cannot resume a removed gameplay scene",
+    "continuous realtime play keeps scene bounded",
+    "recovery and continuous play have no runtime errors"
+  ],
+  "errors": [],
+  "realtimeSeconds": 35,
+  "frameIntervalsMs": {
+    "median": 16.69999999999709,
+    "p95": 16.700000000004366,
+    "max": 16.89999999999418
+  },
+  "scope": "headless desktop Chrome; timing is not a real-device performance certification"
+}

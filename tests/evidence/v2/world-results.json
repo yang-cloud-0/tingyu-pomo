@@ -1,0 +1,27 @@
+{
+  "checks": [
+    "seeded terrain 0,0",
+    "seeded terrain 230,-190",
+    "seeded terrain -5000,9000",
+    "seeded terrain 100000,-100000",
+    "grass dry snow and river generated",
+    "automatic weather changes over time",
+    "snow gradually freezes rivers",
+    "frozen river tiles exist",
+    "heat thaws frozen river",
+    "mood schedules quick weather transition",
+    "day night clock advances",
+    "world seed mood and clock restore",
+    "travel exceeds old fixed arena bounds",
+    "flame unlocks at level two",
+    "frost locked before level three",
+    "frost creates temporary ice patch",
+    "storm unlocks at level five",
+    "six enemy types appear in mixed biome",
+    "endless waves continue after six",
+    "endless run restores world and wave",
+    "world snapshot saved",
+    "world survives serialization"
+  ],
+  "errors": []
+}

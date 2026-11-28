@@ -1,0 +1,26 @@
+{
+  "page": "results",
+  "elapsed": 90.01613333334038,
+  "kills": 40,
+  "hp": 100,
+  "rivalKills": 37,
+  "rivalScore": 593,
+  "record": {
+    "id": "1794553435210-290377",
+    "score": 664,
+    "target": 593,
+    "delta": 24,
+    "won": true,
+    "at": 1794553465476
+  },
+  "matches": 1,
+  "checks": [
+    "complete real ranked round through keyboard controls",
+    "actual AI opponent fights during match",
+    "one stored rank result",
+    "rating compares actual AI score",
+    "no runtime errors"
+  ],
+  "errors": [],
+  "scope": "Real-time 3x ranked round; only mouse and keyboard input, no health/currency/time fixtures"
+}

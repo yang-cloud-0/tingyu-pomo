@@ -1,0 +1,25 @@
+{
+  "checks": [
+    "all twelve new animation frames loaded",
+    "start button opens real combat",
+    "running cycles through multiple atlas frames",
+    "WASD moves freely on both axes",
+    "keyboard full charge uses new windup frame",
+    "release creates textured VFX objects",
+    "pause preserves run",
+    "browser reload retains run",
+    "continue restores position",
+    "training opens permanent progression UI",
+    "buy UI unlocks nova and deducts currency",
+    "unlock survives real page reload",
+    "rain creates cooldown and texture effects",
+    "unlocked nova can be cast",
+    "loadout screen opens from live run",
+    "touch loadout equips selected skill",
+    "return from loadout restores run with new skill UI",
+    "no browser runtime errors",
+    "closing and reopening Chrome retains permanent and run saves"
+  ],
+  "errors": [],
+  "saveScope": "isolated persistent Chrome test profile; user saves untouched"
+}

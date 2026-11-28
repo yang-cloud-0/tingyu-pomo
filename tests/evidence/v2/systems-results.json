@@ -1,0 +1,29 @@
+{
+  "checks": [
+    "actual simulated time 1x",
+    "actual simulated time 2x",
+    "actual simulated time 3x",
+    "actual simulated time 4x",
+    "adaptive algorithm eases sustained injury pressure",
+    "ranked ignores adaptive difficulty",
+    "AI navigates world without manual input",
+    "AI defeats actual spawned enemies",
+    "rank win adds rating",
+    "rank result settles exactly once",
+    "rank defeat subtracts rating",
+    "settings member experience and rank survive serialization",
+    "rank trial resumes mode and target",
+    "rank trial ends after ninety game seconds",
+    "rank scoring rewards kills progress and survival",
+    "rating changes rank badge",
+    "quick kills build an eight-hit chain",
+    "bounty and chain rewards arrive without pausing combat",
+    "chain milestone resumes from save",
+    "ranked rival actually fights and scores",
+    "ranked rival shares terrain seed",
+    "AI rival state survives save and reload",
+    "player save includes rival progress",
+    "defeated rival does not resurrect after reload"
+  ],
+  "errors": []
+}
