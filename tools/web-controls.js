@@ -22,7 +22,7 @@
   <div id="web-dialog-backdrop" hidden><section id="web-dialog" role="dialog" aria-modal="true" aria-labelledby="web-dialog-title"><div id="web-dialog-badge" hidden>水墨武侠动作 · V0.3.0</div><h1 id="web-dialog-title"></h1><p id="web-dialog-copy"></p><div id="web-dialog-actions"></div></section></div>`;
   document.body.append(root);
   const $=id=>document.getElementById(id), send=(action,extra={})=>document.dispatchEvent(new CustomEvent('tingyu-control',{detail:{action,...extra}}));
-  let state={},dialogPhase='',pointer=null,heavyPointer=null;
+  let state={},dialogPhase='',menuHasRun=false,pointer=null,heavyPointer=null;
   function closeMenu(){if(!$('web-menu').hidden){$('web-menu').hidden=true;$('web-more').setAttribute('aria-expanded','false');}}
   root.addEventListener('click',e=>{
     const b=e.target.closest('button');if(!b||b.disabled)return;
@@ -74,9 +74,11 @@
   const names={rain:'雨刃',heal:'回息',nova:'墨潮',flame:'焰息',frost:'霜域',storm:'天雷',light:'轻击',dodge:'闪避'};
   const hotkeys={rain:'Q',heal:'E',nova:'F',flame:'G',frost:'R',storm:'T',light:'J',dodge:'L'};
   function dialog(phase){
+    const samePhase=dialogPhase===phase;
+    if(samePhase&&phase!=='menu')return;
+    dialogPhase=phase;
     const badge=$('web-dialog-badge');
     badge.hidden=phase!=='menu';
-    if(dialogPhase===phase&&phase!=='menu')return;dialogPhase=phase;
     const rankLine=state.rankSummary?`\n${state.rankSummary} · 修炼点 ${state.coins}`:'';
     const info={
       menu:['听雨 · 破墨','水墨无垠试炼 · 三连斩衔接蓄力重击 · 灵泉奇遇与三段远征。'+rankLine,[
@@ -93,8 +95,12 @@
     }[phase];
     $('web-dialog-backdrop').hidden=!info;
     if(!info)return;
-    $('web-dialog-title').textContent=info[0];
-    $('web-dialog-copy').textContent=info[1];
+    setText($('web-dialog-title'),info[0]);
+    setText($('web-dialog-copy'),info[1]);
+    // Keep the same targets between pointerdown and click as menu state ticks.
+    const hasRun=Boolean(state.hasRun);
+    if(phase==='menu'&&samePhase&&menuHasRun===hasRun)return;
+    if(phase==='menu')menuHasRun=hasRun;
     const actions=$('web-dialog-actions');
     actions.replaceChildren();
     for(const [text,action] of info[2]){
