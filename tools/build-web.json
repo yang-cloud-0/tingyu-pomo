@@ -1,0 +1,24 @@
+{
+  "name": "tingyu-reborn",
+  "platform": "web-desktop",
+  "buildPath": "project://build",
+  "outputName": "web-desktop",
+  "debug": true,
+  "sourceMaps": true,
+  "startScene": "d459e75f-84d2-4f58-9b7b-8ed3c088ea44",
+  "scenes": [
+    {
+      "url": "db://assets/scenes/Arena.scene",
+      "uuid": "d459e75f-84d2-4f58-9b7b-8ed3c088ea44"
+    }
+  ],
+  "packages": {
+    "web-desktop": {
+      "webgpu": false,
+      "resolution": {
+        "designWidth": 1280,
+        "designHeight": 720
+      }
+    }
+  }
+}

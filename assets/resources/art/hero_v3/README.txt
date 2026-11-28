@@ -1,0 +1,1 @@
+Built-in image_gen generated a 4-column, 3-row wuxia character atlas from hero_v2/idle_right.png; a second image_gen edit removed the background. 1448 x 1086 RGBA, 362 x 362 cells. First row run cycle; second row light attack; third row heavy windup, heavy contact, recovery, dodge. Runtime mirrors horizontally for left movement. No original asset was overwritten.

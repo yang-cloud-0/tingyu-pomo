@@ -1,0 +1,10 @@
+library/
+temp/
+local/
+build/
+node_modules/
+tests/compiled/
+tests/evidence/browser-profile/
+tools/*.log
+__pycache__/
+profiles/

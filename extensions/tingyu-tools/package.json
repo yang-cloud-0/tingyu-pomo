@@ -1,0 +1,23 @@
+{
+  "name": "tingyu-tools",
+  "package_version": 2,
+  "version": "1.0.0",
+  "description": "Open the Tingyu Arena scene after project import",
+  "main": "main.js",
+  "contributions": {
+    "menu": [
+      {
+        "path": "i18n:menu.extension",
+        "label": "听雨破墨 · 打开主场景",
+        "message": "open-arena"
+      }
+    ],
+    "messages": {
+      "open-arena": {
+        "methods": [
+          "openArena"
+        ]
+      }
+    }
+  }
+}

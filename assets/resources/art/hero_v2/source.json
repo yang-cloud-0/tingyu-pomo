@@ -1,0 +1,42 @@
+{
+  "source": "assets\\image\\tingyu_hero_clear_actions_v2_20261112031242.png",
+  "rects": {
+    "idle": [
+      100,
+      15,
+      950,
+      1055
+    ],
+    "windup": [
+      960,
+      15,
+      1855,
+      1055
+    ],
+    "contact": [
+      1880,
+      145,
+      3072,
+      1055
+    ],
+    "recover": [
+      10,
+      1056,
+      970,
+      2048
+    ],
+    "dodge": [
+      985,
+      1280,
+      1980,
+      2048
+    ],
+    "hurt": [
+      2140,
+      1090,
+      3060,
+      2048
+    ]
+  },
+  "type": "Maker generated derivative; six key poses, no claim of hand-drawn full animation"
+}

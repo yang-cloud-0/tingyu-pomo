@@ -1,0 +1,34 @@
+{
+  "columns": 4,
+  "rows": 3,
+  "width": 1448,
+  "height": 1086,
+  "animations": {
+    "run": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "light": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "heavy": [
+      8,
+      9,
+      10
+    ],
+    "dodge": [
+      11
+    ]
+  },
+  "alpha": [
+    0,
+    255
+  ],
+  "source": "C:\\Users\\Administrator\\.codex\\generated_images\\01a1ce0b-0c1a-77d1-939e-a5a8c8ede1ed\\exec-8f14420b-a310-4612-a2d7-c96fc59117ca.png",
+  "tool": "built-in image_gen; separate transparent-background cleanup"
+}
